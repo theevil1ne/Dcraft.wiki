@@ -9,6 +9,10 @@
 
 I’m a **Data Analyst** on a mission to swap out stethoscopes for SQL queries and dive headfirst into the world of **Data Science, AI, and Automation**. Coming from healthcare, I’ve seen enough messy data to last a lifetime—so why not make a career out of cleaning it?  
 
+<p align="center">
+  <img width="460" height="300" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGR6bmhsM2lsOGx6ajh2Zmt6aGsxMnZvY2Y1OXN3bzlxOTVrYXl2NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fdOA43sHFE6Pu/giphy.gif">
+</p>
+
 ## 🛠️ What’s in This Repo Wonderland?  
 🔹 **Python, SQL & R** – Because one language is never enough  
 🔹 **Data Science & Machine Learning** – Teaching machines to think (so I can think less)  
